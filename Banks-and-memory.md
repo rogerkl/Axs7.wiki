@@ -83,7 +83,9 @@ Save memory files to keep your work, and to move it to another computer or brows
 ### Memory files
 
 - **SAVE MEMORY** (or **SAVE** on the panel) saves everything as one zip file, `axs7-memory-<date and time>.zip`.
-- **LOAD MEMORY** (or **LOAD** on the panel) loads a memory file. It **replaces** what is in memory.
+- **LOAD MEMORY** (or **LOAD** on the panel) loads a memory file. It **replaces** what is in memory. A memory file
+  keeps SLOTS (MIDI view) as it was when saved: one saved for a sampler with 16 slots sets SLOTS to 16 if it is lower,
+  so its samples in slots 7 to 16 work. One saved with fewer slots leaves SLOTS as it is.
 - **CLEAR MEMORY** deletes all samples and banks from memory, after asking. Save first to keep them.
 
 A memory file has:
