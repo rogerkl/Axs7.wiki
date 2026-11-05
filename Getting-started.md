@@ -64,8 +64,9 @@ The current program plays from:
 - a **MIDI keyboard** on the MIDI input, including the X7000's own keyboard. MIDI program change selects the program,
   and bank select (controller 0) the bank.
 
-The bars above the keys show the keygroups of the program. Click a bar to select its keygroup in the PROGRAM view. The
-plate shows how many samples are in memory and how much space they take, and how many voices are playing.
+The bars above the keys show the keygroups of the program. Click a bar to select its keygroup in the PROGRAM view, or
+drag it to change its key range (see [Programs and keygroups](Programs-and-keygroups#on-the-keyboard)). The plate
+shows how many samples are in memory and how much space they take, and how many voices are playing.
 
 ## Next
 

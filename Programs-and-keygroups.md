@@ -26,6 +26,8 @@ Each row is a keygroup:
 | **SEMI** | Transpose, −60 to +60 semitones. |
 | **FINE** | Fine tune, −100 to +100 cents. |
 | **PITCH** | **TRACK** plays higher up the keyboard, **FIXED** plays every key at the root's pitch (the sampler's CONSTANT PITCH), as for drums. |
+| **M**, **S** | Mute and solo, see [Listening to one keygroup](#listening-to-one-keygroup). |
+| **MOVE TO…** | Moves the keygroup to another program, see [Moving a keygroup](#moving-a-keygroup). |
 | **✕** | Removes the keygroup. |
 
 Keygroups can overlap: then a key plays all of them, layered.
@@ -47,7 +49,41 @@ Then set its key range. In the picture above, P1 has the organ from C3 up and th
 
 ![Keygroups shown above the keys](images/keyboard.png)
 
-The bars above the keys show the program's keygroups. Click a bar to select that keygroup in the PROGRAM view.
+The bars above the keys show the program's keygroups, and the green dot on a bar is its root. Click a bar to select
+that keygroup in the PROGRAM view.
+
+Drag a bar to change its keygroup, and the display shows the new range as you go:
+
+- **An end** of the bar moves LOW or HIGH. The root stays where it is.
+- **The middle** of the bar moves the whole keygroup: LOW, HIGH and ROOT together, so it plays the same, only on
+  other keys. Dragged an octave up, a keygroup from C0 to C6 with its root at C3 is then C1 to C7, root C4.
+
+The pointer shows which it will be: a two-way arrow at the ends, a hand in the middle. A keygroup can be dragged past
+the ends of the keyboard. An end that is off the keyboard can't be grabbed, but the middle can.
+
+## Listening to one keygroup
+
+![A layered program with the strings soloed](images/program-solo.png)
+
+Where keygroups overlap, a key plays all of them. To hear one alone:
+
+- **S** (solo) plays only the soloed keygroups. Solo more than one to hear them together.
+- **M** (mute) leaves a keygroup out.
+
+When any keygroup is soloed, only the soloed ones play, muted or not. Turn S off again to go back. The bars show it:
+a soloed keygroup's bar has an S and a green outline, and the bars that don't play are dimmed.
+
+![The bars with the strings soloed](images/keyboard-solo.png)
+
+Mute and solo are only for listening while you work. They aren't saved, and don't change what is sent to the sampler.
+
+## Moving a keygroup
+
+**MOVE TO…** on a keygroup's row lists every program, by bank. Pick one, and the keygroup moves there as it is, with
+its sample, key range and tuning. It leaves the current program. The display says where it went (`MOVED TO B2 P03`).
+
+The sample's slot isn't moved with it. If the keygroup goes to another bank, put the sample in a slot of that bank in
+the BANK view if SEND BANK should send it. See [Banks and memory](Banks-and-memory).
 
 ## Sound belongs to the sample
 
