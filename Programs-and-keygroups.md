@@ -47,6 +47,14 @@ as names, like `C1` or `F#2`. Notes are named as on the sampler, where C3 is MID
 
 Then set its key range. In the picture above, P1 has the organ from C3 up and the bass below it: a split.
 
+## Which programs a sample is in
+
+![The programs a sample is in, in the SAMPLE view](images/sample-programs.png)
+
+In the SAMPLE view, the **PROGRAMS** box under the selected sample's bank and slot lists the programs it has keygroups
+in, with their key ranges. Click one to open it here, with the sample's keygroup selected. A sample in no bank keeps its
+keygroups: they are listed with the program numbers they will play in once the sample is in a bank.
+
 ## On the keyboard
 
 ![Keygroups shown above the keys](images/keyboard.png)

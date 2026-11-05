@@ -75,6 +75,11 @@ The **SAMPLER** box under the list shows the selected sample's **BANK** and **SL
 shows which sample is in each slot of that bank: choosing a taken slot puts that sample in no bank. Changing the bank
 takes the sample's keygroups along. **SEND TO SLOT n** sends it there, see [Sending samples](Sending-samples).
 
+The **PROGRAMS** box under it lists the programs the sample has keygroups in, with their key ranges. Click one to open
+it in the PROGRAM view. A sample in no bank keeps its keygroups, and they are listed too, though no program plays them
+until the sample is in a bank again. See
+[Programs and keygroups](Programs-and-keygroups#which-programs-a-sample-is-in).
+
 There is no limit like the sampler's memory: only the browser's.
 
 ## Next

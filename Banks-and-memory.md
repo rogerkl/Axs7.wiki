@@ -12,7 +12,7 @@ The BANK view shows the current bank:
 - **BANK** picks the bank, and the field next to it is its name. **NEW BANK** adds an empty one, **DELETE BANK**
   deletes the current one with its program names. Its samples stay in memory, in no bank.
 - **The slots**, S01 to S06 here (as many as SLOTS in the MIDI view), are the sampler's slots: which sample is in each.
-  Pick a sample for a slot from its list, where each sample shows where it is now (`(B2 S01)`, `(NO BANK)`). Click a
+  Pick a sample for a slot from its list, where each sample shows where it is now (`(B2 S01)`, `(NO BANK, S03)`). Click a
   slot's number to make it the slot RECEIVE gets; it is highlighted.
 - **The programs**, P01 to P32, are on the right, with how many keygroups each has. Click one to make it the current
   program.
@@ -28,7 +28,7 @@ and a bank's program is the keygroups of the samples in the bank's slots. So:
 - **A sample is in one slot of one bank, or in no bank.** In no bank it is still in memory, with its keygroups, but no
   program plays it.
 - **A slot holds one sample.** A sample put in a slot that has one already takes it, and the sample that was there is
-  put in no bank. It keeps its keygroups, and plays in its programs again when it is put in a bank.
+  put in no bank. It keeps its slot number and its keygroups, and plays in its programs again when it is put in a bank.
 - **A sample's keygroups go with it.** Moved to another bank or slot, it plays in the same program numbers there.
 
 A sample is put in a slot by:
