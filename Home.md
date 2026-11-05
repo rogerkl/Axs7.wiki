@@ -1,1 +1,62 @@
-Welcome to the Axs7 wiki!
+# Axs7 virtual sampler
+
+Axs7 is a sampler that runs in the browser. It plays multi-sample programs and moves samples to and from an
+**Akai X7000 or S700** over MIDI. Its look is loosely based on the X7000's front panel, and it works the way the
+X7000 does: samples with their own sound settings, programs made of key ranges, 32 programs to a bank.
+
+**Open it here: https://rogerkl.github.io/Axs7/**
+
+Nothing to install: it runs in Chrome or Edge, on the computer you connect the sampler to. It is useful without a
+sampler too, as a sampler of its own, and to prepare samples and disk images for one.
+
+![The Axs7 virtual sampler](images/overview.png)
+
+## What it does
+
+**With an X7000 or S700 connected over MIDI**
+
+- **Receive** the sample in any slot of the sampler, with its START, END and loop, scan mode, sound settings and its
+  key ranges in the sampler's programs.
+- **Send** a sample to any slot, with the same settings, so it plays on the sampler as it does here.
+- **Receive or send a whole bank**: every slot of the sampler, and the programs they are in.
+- Play the programs from the sampler's own keyboard, or any MIDI keyboard.
+
+**Without a sampler**
+
+- **Load** WAV files (with their loop), other audio files, and S700/X7000 QuickDisk images (`.qd`, as a Gotek or
+  HxC floppy emulator uses them). S612 disks load too.
+- **Edit** samples without losing anything: START, END and loop points on a zoomable waveform, resampling to the
+  sampler's rates, normalizing, 12 bit, a rendered attack and a crossfade loop. All of these can be undone, until you
+  decide to write them into the sample.
+- **Build programs** of keygroups (key ranges with root, transpose and fine tune), and play them from the on-screen
+  keyboard, the computer keyboard or a MIDI keyboard.
+- **Shape the sound** as on the X7000: level, lowpass filter and release with velocity amounts, and an LFO for vibrato.
+- **Save** samples as WAV files or as X7000 disk images, and everything at once as a memory file.
+
+Memory is kept in the browser between visits, and isn't limited like the sampler's.
+
+## Pages
+
+- [Getting started](Getting-started): opening the app, the front panel, playing and changing values
+
+**With the sampler**
+
+- [Connecting the sampler](Connecting-the-sampler): MIDI ports, slots and the transfer settings
+- [Receiving samples](Receiving-samples): from a slot of the sampler into the app
+- [Sending samples](Sending-samples): from the app to a slot of the sampler
+
+**Without a sampler**
+
+- [Loading samples](Loading-samples): WAV files, audio files and disk images
+- [Editing samples](Editing-samples): points, loops, resampling and the other edits
+- [Programs and keygroups](Programs-and-keygroups): putting samples on the keyboard
+- [Sound: OUT and LFO](Sound-OUT-and-LFO): level, filter, release and vibrato
+
+**Banks and memory**
+
+- [Banks and memory](Banks-and-memory): banks, receiving and sending a whole bank, saving and loading everything
+
+## About
+
+Axs7 is a rewrite and extension of the Java program [Axs7Sds](https://github.com/rogerkl/Axs7Sds). The source is at
+[github.com/rogerkl/Axs7](https://github.com/rogerkl/Axs7), under the MIT license.
