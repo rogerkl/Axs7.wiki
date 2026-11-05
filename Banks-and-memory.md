@@ -2,41 +2,53 @@
 
 ## Banks
 
-A **bank** is what the sampler holds at once: its **32 programs** and **which sample is in each of its slots**. The app
-can have any number of banks, so it can keep several of the sampler's setups: one for each song, for example. The
-samples are in memory, shared by all the banks.
+A **bank** is what the sampler holds at once: **a sample in each of its slots**, and its **32 programs**. The app can
+have any number of banks, so it can keep several of the sampler's setups: one for each song, for example.
 
 The BANK view shows the current bank:
 
 ![The BANK view](images/bank-view.png)
 
 - **BANK** picks the bank, and the field next to it is its name. **NEW BANK** adds an empty one, **DELETE BANK**
-  deletes the current one with its programs and slots (the samples stay in memory).
+  deletes the current one with its program names. Its samples stay in memory, in no bank.
 - **The slots**, S01 to S06 here (as many as SLOTS in the MIDI view), are the sampler's slots: which sample is in each.
-  Click a slot's number to make it the slot RECEIVE and SEND use; it is highlighted.
+  Pick a sample for a slot from its list, where each sample shows where it is now (`(B2 S01)`, `(NO BANK)`). Click a
+  slot's number to make it the slot RECEIVE gets; it is highlighted.
 - **The programs**, P01 to P32, are on the right, with how many keygroups each has. Click one to make it the current
   program.
 
 Other ways to change banks are **BANK ▶** on the panel, BANK in the PROGRAM view, and MIDI bank select (controller 0).
 With more than one bank, the display shows the bank before the program: `B2 P01`.
 
-### Slots and key ranges
+### Samples, slots and key ranges
 
-On the sampler, key ranges belong to the slot: a sample loaded into a slot plays in the programs where the slot had a
-key range. The bank works the same way:
+As on the sampler, the key ranges belong to the samples: each sample has its own key range in the programs it is in,
+and a bank's program is the keygroups of the samples in the bank's slots. So:
 
-- **RECEIVE** puts the received sample in its slot, and its key ranges in the bank's programs of the same numbers, so
-  the bank is as the sampler is.
-- **SEND** puts the sample in the slot and sends its key ranges from the bank's programs.
-- **Picking a sample for a slot** in the BANK view gives it the slot's key ranges, as when the sampler loads a sample
-  without programs. Picking NONE empties the slot, and the key ranges stay with the sample that was there.
-- **Loading a file** puts it in a slot as the sampler loads a disk, see [Loading samples](Loading-samples#load-settings).
+- **A sample is in one slot of one bank, or in no bank.** In no bank it is still in memory, with its keygroups, but no
+  program plays it.
+- **A slot holds one sample.** A sample put in a slot that has one already takes it, and the sample that was there is
+  put in no bank. It keeps its keygroups, and plays in its programs again when it is put in a bank.
+- **A sample's keygroups go with it.** Moved to another bank or slot, it plays in the same program numbers there.
+
+A sample is put in a slot by:
+
+- **RECEIVE** and **RECEIVE BANK**: in the slot it came from, in the current bank, with the key ranges the sampler has
+  for it. See [Receiving samples](Receiving-samples).
+- **Loading a file**: in a slot of the current bank, as the sampler loads a disk. See
+  [Loading samples](Loading-samples#load-settings).
+- **BANK** and **SLOT** in the SAMPLE view's SAMPLER box, for the selected sample. See
+  [Loading samples](Loading-samples#the-sample-list).
+- **Picking a sample for a slot** in the BANK view. Picking NONE empties the slot: its sample is in no bank after.
+
+To use a sample in two banks, load it twice (or SAVE WAV and load the file), and put each in its own bank.
 
 ## Receiving and sending a whole bank
 
 **RECEIVE BANK** receives every slot of the sampler into the current bank, each as RECEIVE does it, with its settings
-and key ranges. A slot whose sample is in no program on the sampler isn't received, and is emptied in the bank. An
-empty slot on the sampler is like that: it has a short test tone in no program.
+and key ranges. A slot whose sample is in no program on the sampler isn't received, and is emptied in the bank: the
+sample that was in it here is put in no bank. An empty slot on the sampler is like that: it has a short test tone in
+no program.
 
 ![The bank after RECEIVE BANK](images/receive-bank.png)
 
@@ -76,13 +88,18 @@ Save memory files to keep your work, and to move it to another computer or brows
 
 A memory file has:
 
-- `memory.json`: the banks, their programs and slots, and each sample's settings and edits
+- `memory.json`: the banks and their programs' names, and each sample's settings, edits, bank, slot and keygroups
 - every sample as a WAV file with its loop, as it sounds
 - `originals/`: the original of each edited sample, so editing goes on from it after loading (see
   [Editing samples](Editing-samples#edits-that-lose-nothing))
 
-Since the samples are plain WAV files, other programs can use them too. Bank files from versions before banks
-(`bank.json`) load as well, their programs put into banks 32 at a time.
+Since the samples are plain WAV files, other programs can use them too.
+
+Memory files and browser memory from versions before samples had their bank and slot load as well, moved over to how
+it is now: each sample in the first bank and slot it was in, with the keygroups that played it there. A sample that
+was in programs but in no slot goes in a free slot. What can't be kept, such as a sample that was in two banks, is
+written to the MIDI log. Bank files from versions before banks (`bank.json`) load too, their programs put into banks
+32 at a time.
 
 To save a single sample, use SAVE WAV or SAVE QD in the SAMPLE view, see [Editing samples](Editing-samples#saving).
 

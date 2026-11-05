@@ -5,9 +5,8 @@ First [connect the sampler](Connecting-the-sampler).
 
 ## Receiving one slot
 
-1. Choose the slot with **SLOT ▲▼** on the panel. The same slot is in the MIDI view and in the SAMPLE view's SAMPLER
-   box.
-2. Press **RECEIVE** on the panel, or **RECEIVE FROM SLOT n** in the SAMPLE view.
+1. Choose the slot with **SLOT ▲▼** on the panel. The same slot is in the MIDI view.
+2. Press **RECEIVE** on the panel.
 3. The RECEIVE LED is lit and the display counts the seconds. Press RECEIVE again to stop. Don't close or reload
    the page meanwhile: the browser asks first, as the sampler's START and END are changed during the transfer.
 
@@ -39,8 +38,9 @@ The received sample gets everything the sampler had:
 - **The scan mode** (one shot, loop, alternating, drum trigger), the direction and the sample rate.
 - **The sound**: level, filter, release and LFO, in the OUT and LFO views.
 - **Its key ranges** in the programs it is in on the sampler. The sample goes in the same slot of the current bank,
-  and its key ranges in the bank's programs by number, so P1 here is P1 on the sampler. See
-  [Banks and memory](Banks-and-memory).
+  and plays in the bank's programs of the same numbers, so P1 here is P1 on the sampler. A sample that was in that
+  slot of the bank before is put in no bank: it stays in memory, with its keygroups. See
+  [Banks and memory](Banks-and-memory#samples-slots-and-key-ranges).
 
 ### FROM THE SAMPLER
 

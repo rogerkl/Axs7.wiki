@@ -20,7 +20,7 @@ Each row is a keygroup:
 
 | | |
 |---|---|
-| **Sample** | The sample it plays. |
+| **Sample** | The sample it plays, one of the bank's, shown with its slot (`S02 STRINGS`). Choosing another moves the keygroup to that sample. |
 | **LOW**, **HIGH** | The key range. |
 | **ROOT** | The key that plays the sample at its own pitch. |
 | **SEMI** | Transpose, −60 to +60 semitones. |
@@ -40,8 +40,10 @@ as names, like `C1` or `F#2`. Notes are named as on the sampler, where C3 is MID
 
 ### Adding keygroups
 
-- **ADD KEYGROUP** in the PROGRAM view adds one for the selected sample, over the whole keyboard.
-- **ADD TO PROGRAM** in the SAMPLE view does the same, without leaving the SAMPLE view.
+- **ADD KEYGROUP** in the PROGRAM view adds one over the whole keyboard, for the selected sample if it is in this
+  bank, else for the bank's first sample.
+- **ADD TO PROGRAM** in the SAMPLE view adds one for the selected sample, without leaving the SAMPLE view. The sample has
+  to be in the current bank.
 
 Then set its key range. In the picture above, P1 has the organ from C3 up and the bass below it: a split.
 
@@ -79,11 +81,13 @@ Mute and solo are only for listening while you work. They aren't saved, and don'
 
 ## Moving a keygroup
 
-**MOVE TO…** on a keygroup's row lists every program, by bank. Pick one, and the keygroup moves there as it is, with
-its sample, key range and tuning. It leaves the current program. The display says where it went (`MOVED TO B2 P03`).
+**MOVE TO…** on a keygroup's row lists the other programs of the bank. Pick one, and the keygroup moves there as it
+is, with its sample, key range and tuning. It leaves the current program. The display says where it went
+(`MOVED TO P03`).
 
-The sample's slot isn't moved with it. If the keygroup goes to another bank, put the sample in a slot of that bank in
-the BANK view if SEND BANK should send it. See [Banks and memory](Banks-and-memory).
+A keygroup can't move to another bank on its own, as it belongs to its sample, and a sample plays in its own bank. To
+use a sample in another bank, move the sample there (BANK in the SAMPLE view): all its keygroups go with it. See
+[Banks and memory](Banks-and-memory#samples-slots-and-key-ranges).
 
 ## Sound belongs to the sample
 
@@ -92,7 +96,8 @@ that plays a sample sounds the same with it. See [Sound: OUT and LFO](Sound-OUT-
 
 ## Programs and the sampler
 
-Programs travel with the samples:
+As on the sampler, the key ranges belong to the samples: a program is the keygroups of the samples in its bank's
+slots. So programs travel with the samples:
 
 - **RECEIVE** puts a sample's key ranges from the sampler in the programs of the same numbers. See
   [Receiving samples](Receiving-samples).

@@ -34,20 +34,19 @@ they were, without these.
 **LOAD SLOT**: which slot of the current bank the sample goes in, as when the sampler loads a disk.
 
 - **FILE**: the slot it was saved from. A WAV file saved from Axs7 knows its slot, other files don't, and then the first
-  free slot is used.
+  free slot is used. If none is free, the sample is in no bank.
 - **1, 2, 3 …**: that slot. With several files, the next ones go in the slots after it.
-- **OFF**: in no slot, only into memory.
+- **OFF**: in no bank, only into memory.
 
-**LOAD PROG**: which programs get the file's key ranges, as on the sampler.
+A sample that was in that slot of the bank before is put in no bank. It stays in memory with its keygroups, see
+[Banks and memory](Banks-and-memory#samples-slots-and-key-ranges).
 
-- **ALL** (the sampler's Pall): all the programs the file has key ranges for.
-- **P1 … P32**: only that program, and only if the file has a key range in it. A sample in P1 and P3, loaded with P2,
-  changes no program.
-- **NONE** (the sampler's P\*\*): no program.
+**LOAD PROG**: which of the file's key ranges the sample keeps, as on the sampler.
 
-As on the sampler, key ranges belong to the slot: when a file goes in a slot that already has a sample, the programs
-it isn't loaded into keep the slot's key ranges, now playing the new sample. A plain file, with no key ranges of its
-own, takes over all of the slot's key ranges.
+- **ALL** (the sampler's Pall): all of them.
+- **P1 … P32**: only the one in that program, if the file has one there. A sample in P1 and P3, loaded with P2, is in
+  no program.
+- **NONE** (the sampler's P\*\*): none.
 
 A sample that ends up in no program is put in the current program across the whole keyboard if that program is
 empty, so you can play it right away. Otherwise use **ADD TO PROGRAM**, see
@@ -57,19 +56,24 @@ The MIDI log says where each file went:
 
 ```
 STRINGS.wav: in slot 2 of BANK 1, in no program
-E PIANO.wav: in slot 3 of BANK 1, in no program
-PAD TAKE.wav: in no slot of BANK 1, in no program
+KICK.wav: in slot 6 of BANK 1, in P5; HIT, in that slot before, is in no bank now
+PAD TAKE.wav: in no bank
 ```
 
 ## The sample list
 
-The list shows every sample in memory, shared by all banks. Click one to select it for editing.
+The list shows every sample in memory. Click one to select it for editing.
 
 | Column | |
 |---|---|
 | **RATE** | The sample rate. `44.1K!` means it isn't one of the sampler's rates: it will be resampled when sent. |
 | **LENGTH** | The part that plays, START to END. `1.70S!` means the sampler can't take it whole. See [Editing samples](Editing-samples). |
 | **LOOP** | The scan mode: ONE (one shot), LOOP, ALT (alternating) or DRUM (drum trigger). ◀ in front means it plays in reverse. |
+| **SLOT** | Its bank and slot: `B1 S03`, or `– S03` when it is in no bank. |
+
+The **SAMPLER** box under the list shows the selected sample's **BANK** and **SLOT**, and changes them. The slot list
+shows which sample is in each slot of that bank: choosing a taken slot puts that sample in no bank. Changing the bank
+takes the sample's keygroups along. **SEND TO SLOT n** sends it there, see [Sending samples](Sending-samples).
 
 There is no limit like the sampler's memory: only the browser's.
 

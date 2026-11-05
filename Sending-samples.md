@@ -1,13 +1,15 @@
 # Sending samples
 
-SEND puts the selected sample in a slot of the sampler, with its settings and its key ranges. It replaces what is in
-that slot. First [connect the sampler](Connecting-the-sampler).
+SEND puts the selected sample in its slot on the sampler, with its settings and its key ranges. It replaces what is
+in that slot. First [connect the sampler](Connecting-the-sampler).
 
 ## Sending one sample
 
 1. Select the sample in the SAMPLE view.
-2. Choose the slot with **SLOT ▲▼** on the panel, or SLOT in the SAMPLE view's SAMPLER box.
-3. Press **SEND** on the panel, or **SEND TO SLOT n** in the SAMPLE view.
+2. It is sent to its own slot, shown in the SAMPLER box under the sample list. To send it to another slot, choose
+   that slot there first (see [Banks and memory](Banks-and-memory#samples-slots-and-key-ranges)). A sample with no
+   slot can't be sent until it has one.
+3. Press **SEND** on the panel, or **SEND TO SLOT n** in the SAMPLER box.
 4. The SEND LED is lit while it is sending. Press SEND again to stop.
 
 ![The SAMPLER box in the SAMPLE view](images/sampler-group.png)
@@ -26,7 +28,7 @@ If the sampler answers the parameter request (see [Connecting the sampler](Conne
 ![The MIDI log after SEND](images/send-log.png)
 
 So the sample plays on the sampler as it does here, in the same programs. A sample in no program here keeps the key
-ranges, root and fine tune the slot already has on the sampler. The current bank then has the sample in that slot.
+ranges, root and fine tune the slot already has on the sampler.
 
 If the sampler doesn't answer, only START to END is sent, as a sample dump has no START. The log then says what to set
 START to on the sampler.
