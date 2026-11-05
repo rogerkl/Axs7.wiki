@@ -38,11 +38,11 @@ Above the waveform are the sample's **name** (type to rename it), its rate, numb
 |---|---|
 | **START** | Where playing starts. |
 | **END** | Where a one shot stops. The loop ends at END at the latest: moving END before the loop end pulls the loop end with it. |
-| **SCAN** | As on the X7000: **ONE** shot plays until the key is let go, **LOOP** repeats the loop, **ALT** plays the loop back and forth, **DRUM** (drum trigger) plays to the end whatever the key does. |
-| **DIR** | **FWD**, or **REV** to play from END back to START, as the X7000's SCAN DIRECTION. A loop then plays mirrored. |
+| **SCAN** | As on the sampler: **ONE** shot plays until the key is let go, **LOOP** repeats the loop, **ALT** plays the loop back and forth, **DRUM** (drum trigger) plays to the end whatever the key does. |
+| **DIR** | **FWD**, or **REV** to play from END back to START, as the sampler's SCAN DIRECTION. A loop then plays mirrored. |
 | **LOOP START**, **LOOP END** | The loop. |
 
-The detail on the display shows each point in seconds. As on the X7000, START can be inside the loop, after the loop
+The detail on the display shows each point in seconds. As on the sampler, START can be inside the loop, after the loop
 start: the sample then plays from START to the loop end once, and loops back to a loop start before it.
 
 **PLAY** (hold it) plays the sample at its own pitch, as PLAY SMP on the panel does.
@@ -74,7 +74,7 @@ points stay at the same times, and the keygroups play the sample at the same pit
 
 ### Attack
 
-The X7000 has no attack setting, so **ATTACK** renders one into the sample: what plays first fades in from silence.
+The sampler has no attack setting, so **ATTACK** renders one into the sample: what plays first fades in from silence.
 
 - **LENGTH**: in ms, OFF for none.
 - **SHAPE**: **LIN** rises evenly, **CURVE** starts slower, like an exponential attack.
@@ -128,7 +128,7 @@ Its points, scan mode, direction and sound can still be changed.
 - **SAVE WAV** saves the sample as it sounds, as a WAV file with its loop, which other programs read. Axs7 also writes
   its START, END, scan mode, direction, sound, slot and key ranges into it, which other programs skip. Loading the file
   again brings all of it back.
-- **SAVE QD** saves the sample as an S700/X7000 disk image (`.qd`) for a Gotek or HxC floppy emulator, with its
+- **SAVE QD** saves the sample as a disk image for the sampler (`.qd`) for a Gotek or HxC floppy emulator, with its
   settings and key ranges. It is saved at the nearest sampler rate and 12 bit. On the sampler the root note and fine
   tune belong to the sample, so the first keygroup's are saved, and the other keygroups' roots go in their transpose.
   The MIDI log says what had to change. Saved images are tested by loading them in Axs7, not yet on a sampler.

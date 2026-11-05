@@ -36,7 +36,7 @@ key range. The bank works the same way:
 
 **RECEIVE BANK** receives every slot of the sampler into the current bank, each as RECEIVE does it, with its settings
 and key ranges. A slot whose sample is in no program on the sampler isn't received, and is emptied in the bank. An
-empty slot on the X7000 is like that: it has a short test tone in no program.
+empty slot on the sampler is like that: it has a short test tone in no program.
 
 ![The bank after RECEIVE BANK](images/receive-bank.png)
 

@@ -60,7 +60,7 @@ The AS SENT box tells what will happen: `MADE 12 BIT WHEN SENT`, `12 BIT, SENT A
 ## Saving for a floppy emulator instead
 
 To move a sample to the sampler on a disk, as with a Gotek or HxC floppy emulator, use **SAVE QD** in the SAMPLE view.
-It saves an S700/X7000 disk image (`.qd`) of the sample with its settings and key ranges. See
+It saves a disk image for the sampler (`.qd`) of the sample with its settings and key ranges. See
 [Editing samples](Editing-samples#saving).
 
 ## Next

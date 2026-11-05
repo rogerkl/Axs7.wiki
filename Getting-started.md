@@ -50,7 +50,7 @@ then change it with any of these:
 - the **arrow keys**, with **Shift** (or Page Up and Page Down) for bigger steps
 - a **double click**, to type the value. Notes can be typed as names, like `F#2`.
 
-Values are 0–99 where the X7000 has them that way. Notes are named as on the X7000, where C3 is MIDI note 60.
+Values are 0–99 where the sampler has them that way. Notes are named as on the sampler, where C3 is MIDI note 60.
 
 ## Playing
 
@@ -69,5 +69,5 @@ plate shows how many samples are in memory and how much space they take, and how
 
 ## Next
 
-- With an X7000 or S700: [Connecting the sampler](Connecting-the-sampler)
+- With the sampler: [Connecting the sampler](Connecting-the-sampler)
 - Without one: [Loading samples](Loading-samples)

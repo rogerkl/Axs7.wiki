@@ -1,7 +1,7 @@
 # Connecting the sampler
 
-The app talks to an Akai X7000 or S700 over MIDI. It sends and receives samples with the sampler's sample dump
-messages, and reads and sets each slot's settings with the S700's sample parameter messages. Both work on the X7000.
+The app talks to the sampler (an Akai S700 or X7000) over MIDI. It sends and receives samples with the sampler's
+sample dump messages, and reads and sets each slot's settings with its sample parameter messages.
 
 ## What you need
 
@@ -37,12 +37,12 @@ in.
 |---|---|
 | **KEYB CHAN** | The MIDI channel the app plays from: OMNI for all, or 1–16. |
 | **SLOT** | The sampler slot RECEIVE and SEND use, the same as SLOT ▲▼ on the panel. |
-| **SLOTS** | How many sample slots the sampler has: **6** on a standard X7000, **16** with the ASK70 memory expansion. RECEIVE BANK and SEND BANK go through all of them. |
-| **SYSEX CHAN** | The MIDI channel for the sample parameter messages. An X7000 answers on channel 1. REQUEST PARAMETERS finds the right one if it isn't. |
+| **SLOTS** | How many sample slots the sampler has: **6** on a standard sampler, **16** with the ASK70 memory expansion. RECEIVE BANK and SEND BANK go through all of them. |
+| **SYSEX CHAN** | The MIDI channel for the sample parameter messages. Usually channel 1. REQUEST PARAMETERS finds the right one if it isn't. |
 | **RECEIVE ALL** | ON (the default) gets the whole of a slot's memory when receiving, not only START to END. See [Receiving samples](Receiving-samples). |
-| **ACK MS** | How often the app answers the sampler while receiving. The default 50 ms works on the X7000. |
+| **ACK MS** | How often the app answers the sampler while receiving. The default 50 ms works on the sampler. |
 | **LOOKAHEAD** | How far ahead (in ms) those answers are scheduled. |
-| **FILLER** | Pauses between blocks when sending. The X7000 doesn't need them, leave it at 0. |
+| **FILLER** | Pauses between blocks when sending. The sampler doesn't need them, leave it at 0. |
 
 ## Checking the connection: REQUEST PARAMETERS
 

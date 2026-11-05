@@ -1,6 +1,6 @@
 # Programs and keygroups
 
-A program puts samples on the keyboard. As on the X7000, it is a set of **keygroups**, each one a sample over a key
+A program puts samples on the keyboard. As on the sampler, it is a set of **keygroups**, each one a sample over a key
 range, with its pitch. A bank has 32 programs, P1 to P32, as the sampler has (see [Banks and memory](Banks-and-memory)).
 
 ![The PROGRAM view](images/program-view.png)
@@ -25,7 +25,7 @@ Each row is a keygroup:
 | **ROOT** | The key that plays the sample at its own pitch. |
 | **SEMI** | Transpose, −60 to +60 semitones. |
 | **FINE** | Fine tune, −100 to +100 cents. |
-| **PITCH** | **TRACK** plays higher up the keyboard, **FIXED** plays every key at the root's pitch (the X7000's CONSTANT PITCH), as for drums. |
+| **PITCH** | **TRACK** plays higher up the keyboard, **FIXED** plays every key at the root's pitch (the sampler's CONSTANT PITCH), as for drums. |
 | **✕** | Removes the keygroup. |
 
 Keygroups can overlap: then a key plays all of them, layered.
@@ -34,7 +34,7 @@ Keygroups can overlap: then a key plays all of them, layered.
 
 As on the sampler, select LOW, HIGH or ROOT (a ♪ shows next to its label) and play a key, on the screen, the computer
 keyboard or a MIDI keyboard. A key played for LOW moves on to HIGH, so a range is two keys. Notes can also be typed
-as names, like `C1` or `F#2`. Notes are named as on the X7000, where C3 is MIDI note 60.
+as names, like `C1` or `F#2`. Notes are named as on the sampler, where C3 is MIDI note 60.
 
 ### Adding keygroups
 
@@ -51,7 +51,7 @@ The bars above the keys show the program's keygroups. Click a bar to select that
 
 ## Sound belongs to the sample
 
-As on the X7000, a sample's sound (level, filter, release, LFO) is the sample's own, not the program's. Every program
+As on the sampler, a sample's sound (level, filter, release, LFO) is the sample's own, not the program's. Every program
 that plays a sample sounds the same with it. See [Sound: OUT and LFO](Sound-OUT-and-LFO).
 
 ## Programs and the sampler

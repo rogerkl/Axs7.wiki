@@ -1,8 +1,9 @@
 # Axs7 virtual sampler
 
 Axs7 is a sampler that runs in the browser. It plays multi-sample programs and moves samples to and from an
-**Akai X7000 or S700** over MIDI. Its look is loosely based on the X7000's front panel, and it works the way the
-X7000 does: samples with their own sound settings, programs made of key ranges, 32 programs to a bank.
+**Akai S700 or X7000** over MIDI. The two are the same sampler, the S700 as a rack and the X7000 with a keyboard, so
+this guide calls both **the sampler**. Axs7's look is loosely based on the sampler's front panel, and it works the way
+the sampler does: samples with their own sound settings, programs made of key ranges, 32 programs to a bank.
 
 **Open it here: https://rogerkl.github.io/Axs7/**
 
@@ -13,25 +14,25 @@ sampler too, as a sampler of its own, and to prepare samples and disk images for
 
 ## What it does
 
-**With an X7000 or S700 connected over MIDI**
+**With the sampler connected over MIDI**
 
 - **Receive** the sample in any slot of the sampler, with its START, END and loop, scan mode, sound settings and its
   key ranges in the sampler's programs.
 - **Send** a sample to any slot, with the same settings, so it plays on the sampler as it does here.
 - **Receive or send a whole bank**: every slot of the sampler, and the programs they are in.
-- Play the programs from the sampler's own keyboard, or any MIDI keyboard.
+- Play the programs from any MIDI keyboard, the X7000's own included.
 
 **Without a sampler**
 
-- **Load** WAV files (with their loop), other audio files, and S700/X7000 QuickDisk images (`.qd`, as a Gotek or
+- **Load** WAV files (with their loop), other audio files, and the sampler's QuickDisk images (`.qd`, as a Gotek or
   HxC floppy emulator uses them). S612 disks load too.
 - **Edit** samples without losing anything: START, END and loop points on a zoomable waveform, resampling to the
   sampler's rates, normalizing, 12 bit, a rendered attack and a crossfade loop. All of these can be undone, until you
   decide to write them into the sample.
 - **Build programs** of keygroups (key ranges with root, transpose and fine tune), and play them from the on-screen
   keyboard, the computer keyboard or a MIDI keyboard.
-- **Shape the sound** as on the X7000: level, lowpass filter and release with velocity amounts, and an LFO for vibrato.
-- **Save** samples as WAV files or as X7000 disk images, and everything at once as a memory file.
+- **Shape the sound** as on the sampler: level, lowpass filter and release with velocity amounts, and an LFO for vibrato.
+- **Save** samples as WAV files or as disk images for the sampler, and everything at once as a memory file.
 
 Memory is kept in the browser between visits, and isn't limited like the sampler's.
 

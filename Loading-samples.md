@@ -9,11 +9,11 @@ Press **LOAD FILE** on the panel, or **LOAD WAV / QD** in the SAMPLE view, and p
 - **WAV files**, with the loop from the file if it has one (the `smpl` chunk other programs write). A WAV file saved
   from Axs7 also brings back its START and END, scan mode, sound, and its slot and key ranges.
 - **Other audio files** the browser can read, such as MP3, OGG or FLAC.
-- **S700/X7000 QuickDisk images** (`.qd`), as the HxC floppy emulator and FlashFloppy on a Gotek use them. A disk holds
-  one sample with its settings: it loads with its points, scan mode, rate, sound and key ranges, marked FROM THE
-  SAMPLER, just as if it had been received.
-- **S612 disk images** (`.qd`). The S612 has no programs, so as on the X7000 its sample gets a program of its own,
-  keys C1 to C6. Its start, end and loop aren't read yet, so it loads as a one shot of the whole memory.
+- **The sampler's QuickDisk images** (`.qd`), as the HxC floppy emulator and FlashFloppy on a Gotek use them. A
+  disk holds one sample with its settings: it loads with its points, scan mode, rate, sound and key ranges, marked
+  FROM THE SAMPLER, just as if it had been received.
+- **S612 disk images** (`.qd`). The S612 has no programs, so as the sampler does, Axs7 gives its sample a program of
+  its own, keys C1 to C6. Its start, end and loop aren't read yet, so it loads as a one shot of the whole memory.
 
 ![The load settings and the samples in memory](images/load-list.png)
 
