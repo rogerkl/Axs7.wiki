@@ -6,6 +6,13 @@ Open **https://rogerkl.github.io/Axs7/** in **Chrome or Edge**. Both have Web MI
 which the transfers need. The app keeps what you load or receive in the browser between visits (see
 [Banks and memory](Banks-and-memory)).
 
+It opens with only the front panel and the keyboard, for playing:
+
+![The app as it opens, for playing](images/play-view.png)
+
+The six buttons under **SAMPLE, OUT, LFO, PROGRAM, MIDI, BANK** each open a view below the panel, with its LED lit.
+Pressing the lit one again closes the view, back to only playing.
+
 Browsers don't allow sound before you touch the page, so the display says `PLAY A KEY TO START` at first. Any click
 or key press starts the audio.
 
@@ -18,7 +25,7 @@ From left to right:
 | Part | What it does |
 |---|---|
 | **PITCH**, **MOD**, **VOLUME** | Pitch bend, modulation (vibrato at the sample's LFO speed) and the overall volume. MIDI pitch bend and modulation move them too. |
-| **Display** | Line 1 shows the sample with its slot (`S02 STRINGS`) in the SAMPLE, OUT and LFO views, or the program (`P01 ORGAN BASS`, with `B2` in front when there is more than one bank) in the others. Line 2 shows the selected parameter and its value, or what just happened (`RECEIVED SLOT 1`). |
+| **Display** | Line 1 shows the sample with its slot (`S02 STRINGS`) in the SAMPLE, OUT and LFO views, or the program (`P01 ORGAN BASS`, with `B2` in front when there is more than one bank) in the others and with no view open. Line 2 shows the selected parameter and its value, or what just happened (`RECEIVED SLOT 1`). |
 | **DATA** | The data knob: turn it to change the selected parameter. |
 | **PROG ◀ / PROG ▶** | The previous or next program, P1 to P32. |
 | **BANK ▶** | The next bank. |
@@ -28,7 +35,7 @@ From left to right:
 | **SLOT ▲▼** | The sampler slot RECEIVE gets, into the same slot of the current bank. |
 | **RECEIVE / SEND** | Receive the sample in that slot from the sampler, or send the selected sample to its own slot. The LED is lit while a transfer runs, and pressing the button again stops it. See [Receiving samples](Receiving-samples) and [Sending samples](Sending-samples). |
 | **SAVE / LOAD** | Save the whole memory to a file, or load one, see [Banks and memory](Banks-and-memory). |
-| **SAMPLE, OUT, LFO, PROGRAM, MIDI, BANK** | The six views shown below the panel. |
+| **SAMPLE, OUT, LFO, PROGRAM, MIDI, BANK** | Open the six views below the panel. The lit one again closes its view. |
 
 The views:
 
