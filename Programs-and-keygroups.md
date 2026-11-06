@@ -35,8 +35,10 @@ Keygroups can overlap: then a key plays all of them, layered.
 ### Setting keys by playing them
 
 As on the sampler, select LOW, HIGH or ROOT (a ♪ shows next to its label) and play a key, on the screen, the computer
-keyboard or a MIDI keyboard. A key played for LOW moves on to HIGH, so a range is two keys. Notes can also be typed
-as names, like `C1` or `F#2`. Notes are named as on the sampler, where C3 is MIDI note 60.
+keyboard or a MIDI keyboard. A key played for LOW moves on to HIGH, so a range is two keys. A selected value takes one
+key: then the ♪ goes, and playing on doesn't change it, while the knob still does. Select it again to set it with
+another key. Notes can also be typed as names, like `C1` or `F#2`. Notes are named as on the sampler, where C3 is MIDI
+note 60.
 
 ### Adding keygroups
 
@@ -64,7 +66,7 @@ that keygroup in the PROGRAM view.
 
 Drag a bar to change its keygroup, and the display shows the new range as you go:
 
-- **An end** of the bar moves LOW or HIGH. The root stays where it is.
+- **An end** of the bar moves LOW or HIGH to the key under the pointer. The root stays where it is.
 - **The middle** of the bar moves the whole keygroup: LOW, HIGH and ROOT together, so it plays the same, only on
   other keys. Dragged an octave up, a keygroup from C0 to C6 with its root at C3 is then C1 to C7, root C4.
 
