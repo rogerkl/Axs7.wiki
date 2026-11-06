@@ -17,7 +17,7 @@ The BANK view shows the current bank:
 - **The programs**, P01 to P32, are on the right, with how many keygroups each has. Click one to make it the current
   program.
 
-Other ways to change banks are **BANK ▶** on the panel, BANK in the PROGRAM view, and MIDI bank select (controller 0).
+Other ways to change banks are **BANK ◀ / BANK ▶** on the panel, BANK in the PROGRAM view, and MIDI bank select (controller 0).
 With more than one bank, the display shows the bank before the program: `B2 P01`.
 
 ### Samples, slots and key ranges

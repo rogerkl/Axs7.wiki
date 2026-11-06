@@ -27,11 +27,10 @@ From left to right:
 | **PITCH**, **MOD**, **VOLUME** | Pitch bend, modulation (vibrato at the sample's LFO speed) and the overall volume. MIDI pitch bend and modulation move them too. |
 | **Display** | Line 1 shows the sample with its slot (`S02 STRINGS`) in the SAMPLE, OUT and LFO views, or the program (`P01 ORGAN BASS`, with `B2` in front when there is more than one bank) in the others and with no view open. Line 2 shows the selected parameter and its value, or what just happened (`RECEIVED SLOT 1`). |
 | **DATA** | The data knob: turn it to change the selected parameter. |
-| **PROG ◀ / PROG ▶** | The previous or next program, P1 to P32. |
-| **BANK ▶** | The next bank. |
 | **LOAD FILE** | Load WAV, audio or disk image files, see [Loading samples](Loading-samples). |
-| **PLAY SMP** | Hold to play the selected sample at its own pitch. |
+| **PROG ◀ / PROG ▶** | The previous or next program, P1 to P32. |
 | **PANIC** | Stop all sound. |
+| **BANK ◀ / BANK ▶** | The previous or next bank, with the same program number in it. |
 | **SLOT ▲▼** | The sampler slot RECEIVE gets, into the same slot of the current bank. |
 | **RECEIVE / SEND** | Receive the sample in that slot from the sampler, or send the selected sample to its own slot. The LED is lit while a transfer runs, and pressing the button again stops it. See [Receiving samples](Receiving-samples) and [Sending samples](Sending-samples). |
 | **SAVE / LOAD** | Save the whole memory to a file, or load one, see [Banks and memory](Banks-and-memory). |

@@ -8,7 +8,7 @@ range, with its pitch. A bank has 32 programs, P1 to P32, as the sampler has (se
 ## Choosing a program
 
 - **PROG ◀ / PROG ▶** on the panel, or **PROGRAM** at the top of the PROGRAM view
-- **BANK** in the PROGRAM view, or **BANK ▶** on the panel, for the same program number in another bank
+- **BANK** in the PROGRAM view, or **BANK ◀ / BANK ▶** on the panel, for the same program number in another bank
 - MIDI program change, and bank select (controller 0)
 
 Type a name for the program in the field next to the number. **CLEAR PROGRAM** takes all its keygroups out; the

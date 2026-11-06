@@ -45,7 +45,7 @@ Above the waveform are the sample's **name** (type to rename it), its rate, numb
 The detail on the display shows each point in seconds. As on the sampler, START can be inside the loop, after the loop
 start: the sample then plays from START to the loop end once, and loops back to a loop start before it.
 
-**PLAY** (hold it) plays the sample at its own pitch, as PLAY SMP on the panel does.
+**PLAY** (hold it) plays the sample at its own pitch.
 
 ## Fitting in the sampler
 
