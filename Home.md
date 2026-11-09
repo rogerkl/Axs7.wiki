@@ -27,8 +27,8 @@ sampler too, as a sampler of its own, and to prepare samples and disk images for
 - **Load** WAV files (with their loop), other audio files, and the sampler's QuickDisk images (`.qd`, as a Gotek or
   HxC floppy emulator uses them). S612 disks load too.
 - **Edit** samples without losing anything: START, END and loop points on a zoomable waveform, resampling to the
-  sampler's rates, normalizing, 12 bit, a rendered attack and a crossfade loop. All of these can be undone, until you
-  decide to write them into the sample.
+  sampler's rates, normalizing, 12 bit, a rendered attack and fade out, and a crossfade loop. All of these can be
+  undone, until you decide to write them into the sample.
 - **Build programs** of keygroups (key ranges with root, transpose and fine tune), and play them from the on-screen
   keyboard, the computer keyboard or a MIDI keyboard.
 - **Shape the sound** as on the sampler: level, lowpass filter and release with velocity amounts, and an LFO for vibrato.

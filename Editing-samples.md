@@ -28,8 +28,8 @@ Above the waveform are the sample's **name** (type to rename it), its rate, numb
   sample and where the view is; click it to move there.
 - What isn't used is dimmed: before START and after END.
 - The red dashed **SAMPLER LIMIT** line shows where the sampler's 32752 samples end, counted from START.
-- An attack and a crossfade loop are drawn on it: above, the curves at START are the attack, and the shaded parts
-  before the loop start and before the loop end are the two sides of the crossfade.
+- An attack, a fade out and a crossfade loop are drawn on it: the curves at START are the attack, those at END the
+  fade out, and the shaded parts before the loop start and before the loop end are the two sides of the crossfade.
 - While a note plays the sample, a line shows where each voice is playing.
 
 ## Points and scan mode
@@ -80,6 +80,20 @@ The sampler has no attack setting, so **ATTACK** renders one into the sample: wh
 - **SHAPE**: **LIN** rises evenly, **CURVE** starts slower, like an exponential attack.
 
 The attack starts at START (at END when reversed) and has to end before the loop starts.
+
+### Fade out
+
+**FADE OUT** renders the other end: what plays last fades to silence at END. With it, a one shot or a drum can be cut
+short, END moved well before its natural end, without a click where it stops, and then trimmed to save memory (see
+[TRIM](#trim)).
+
+- **LENGTH**: in ms, OFF for none, at most all that plays.
+- **SHAPE**: **LIN** falls evenly, **CURVE** falls fast and then slower, like the release.
+
+![A snare cut short at END, its last 40 ms faded out](images/edit-fade-out.png)
+
+The fade ends at END (at START when reversed, where playing ends then). It is for samples that aren't looped: a
+looped sample plays on while the key is held, and its release fades it out.
 
 ### Crossfade
 
@@ -133,7 +147,8 @@ all of the sample plays.
 ## Received samples
 
 A sample received from the sampler, or loaded from a disk image, is marked **FROM THE SAMPLER**. It is sent back
-exactly as it came, so its audio isn't edited: there are no attack, crossfade, resample or normalize settings for it.
+exactly as it came, so its audio isn't edited: there are no attack, fade out, crossfade, resample or normalize
+settings for it.
 Its points, scan mode, direction and sound can still be changed, and TRIM cuts off what doesn't play.
 
 **ALLOW EDITS** lets its audio be edited like a loaded sample's. It is then sent and saved as edited, no longer as it

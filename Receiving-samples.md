@@ -45,7 +45,7 @@ The received sample gets everything the sampler had:
 ### FROM THE SAMPLER
 
 A received sample is marked **FROM THE SAMPLER**. It is sent back exactly as it came, bit for bit, so its audio isn't
-edited: no resampling, normalizing, attack or crossfade. Its points, scan mode, direction and sound can still be set.
+edited: no resampling, normalizing, attack, fade out or crossfade. Its points, scan mode, direction and sound can still be set.
 It stays marked when saved as a WAV file or in a memory file, so loading it again keeps it that way.
 
 ### With RECEIVE ALL off
