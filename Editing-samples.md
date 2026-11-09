@@ -117,11 +117,27 @@ those 1.5 s at 19.8 kHz, with no edits left to undo:
 It asks first. The original as loaded is let go: RESET EDITS then goes back to this new version. A memory file saved
 before still has the original. The button is greyed out when there is nothing to write or cut.
 
+### TRIM
+
+**TRIM** cuts off what doesn't play: the audio before START (or before the loop start, if that is earlier) and after
+END, from the original too. The sample sounds the same, it only takes less memory: for a sampler or a player with
+little room. Unlike APPLY EDITS it changes nothing else, so it works for a sample **from the sampler** too, which
+still plays exactly as it came. Its edits stay as they are; a resampled or crossfaded sample is trimmed with
+APPLY EDITS instead, as those edits use more of the original than plays.
+
+![A sample from the sampler, received whole: TRIM keeps 1.30 s of 1.70 s](images/edit-trim.png)
+
+It asks first, and what is cut off is let go; a memory file saved before still has it. The button is greyed out when
+all of the sample plays.
+
 ## Received samples
 
 A sample received from the sampler, or loaded from a disk image, is marked **FROM THE SAMPLER**. It is sent back
 exactly as it came, so its audio isn't edited: there are no attack, crossfade, resample or normalize settings for it.
-Its points, scan mode, direction and sound can still be changed.
+Its points, scan mode, direction and sound can still be changed, and TRIM cuts off what doesn't play.
+
+**ALLOW EDITS** lets its audio be edited like a loaded sample's. It is then sent and saved as edited, no longer as it
+came, and loses the FROM THE SAMPLER mark for good: receive it again to have the sampler's own. It asks first.
 
 ## Saving
 
