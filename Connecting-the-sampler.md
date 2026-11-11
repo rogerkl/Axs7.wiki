@@ -73,6 +73,11 @@ The log at the bottom of the MIDI view records everything that goes on: connecti
 settings that came with it, where loaded files went, and warnings. When something goes wrong, the display says
 `SEE MIDI`, and the log says what happened.
 
+## SM-87 on an M-VAVE FM-1
+
+[SM-87](SM-87), a firmware for the M-VAVE FM-1, answers as an X7000 with 16 slots on channel 1. Connect the FM-1 by
+USB, choose its port as INPUT and OUTPUT, and set SLOTS to 16. Receiving and sending then work as with the sampler.
+
 ## Next
 
 - [Receiving samples](Receiving-samples)

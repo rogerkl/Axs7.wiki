@@ -123,6 +123,11 @@ each change:
   keygroups' roots go into their transpose.
 - It has 32 programs, and transposes at most 5 octaves either way.
 
+## Drums for SM-87
+
+In [SM-87](SM-87)'s DRUMS bank, P1 to P16 are drums, and this view edits them as drums: one keygroup each, tuned in
+whole semitones (no FINE), with a LEVEL and a PAN of the drum's own. See [SM-87](SM-87#drums).
+
 ## Next
 
 - [Sound: OUT and LFO](Sound-OUT-and-LFO)

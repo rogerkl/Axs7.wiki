@@ -20,3 +20,7 @@
 **Banks and memory**
 
 - [Banks and memory](Banks-and-memory)
+
+**SM-87 on the M-VAVE FM-1**
+
+- [SM-87](SM-87)

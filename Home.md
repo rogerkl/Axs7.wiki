@@ -34,6 +34,12 @@ sampler too, as a sampler of its own, and to prepare samples and disk images for
 - **Shape the sound** as on the sampler: level, lowpass filter and release with velocity amounts, and an LFO for vibrato.
 - **Save** samples as WAV files or as disk images for the sampler, and everything at once as a memory file.
 
+**With SM-87 on an M-VAVE FM-1**
+
+- SM-87's sampler talks to Axs7 as an X7000 does: send and receive samples over USB.
+- **Build samples and a drum kit into SM-87's firmware**: a SAMPLES bank, and a DRUMS bank of the HR-16's 16 drums,
+  with a meter of the room they take. Then install it on the FM-1 from the page, or save it as a firmware package.
+
 Memory is kept in the browser between visits, and isn't limited like the sampler's.
 
 ## Pages
@@ -56,6 +62,10 @@ Memory is kept in the browser between visits, and isn't limited like the sampler
 **Banks and memory**
 
 - [Banks and memory](Banks-and-memory): banks, receiving and sending a whole bank, saving and loading everything
+
+**SM-87 on the M-VAVE FM-1**
+
+- [SM-87](SM-87): samples and a drum kit built into SM-87's firmware, and installing it on the FM-1
 
 ## About
 

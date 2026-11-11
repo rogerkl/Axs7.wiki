@@ -17,6 +17,9 @@ The BANK view shows the current bank:
 - **The programs**, P01 to P32, are on the right, with how many keygroups each has. Click one to make it the current
   program.
 
+Two banks can be [SM-87](SM-87)'s, made with **INIT SM-87 BANKS** in the BANK view's SM-87 section: their samples
+and drum kit go into SM-87's firmware.
+
 Other ways to change banks are **BANK ◀ / BANK ▶** on the panel, BANK in the PROGRAM view, and MIDI bank select (controller 0).
 With more than one bank, the display shows the bank before the program: `B2 P01`.
 
