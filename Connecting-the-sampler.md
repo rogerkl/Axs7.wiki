@@ -75,8 +75,9 @@ settings that came with it, where loaded files went, and warnings. When somethin
 
 ## SM-87 on an M-VAVE FM-1
 
-[SM-87](SM-87), a firmware for the M-VAVE FM-1, answers as an X7000 with 16 slots on channel 1. Connect the FM-1 by
-USB, choose its port as INPUT and OUTPUT, and set SLOTS to 16. Receiving and sending then work as with the sampler.
+[SM-87](SM-87), a firmware for the M-VAVE FM-1, answers as the sampler does, with 16 slots, on channel 1. Connect the
+FM-1 by USB, choose its port as INPUT and OUTPUT, and set SLOTS to 16. Receiving and sending then work as with the
+sampler.
 
 ## Next
 
