@@ -144,12 +144,50 @@ APPLY EDITS instead, as those edits use more of the original than plays.
 It asks first, and what is cut off is let go; a memory file saved before still has it. The button is greyed out when
 all of the sample plays.
 
+## Making a sample smaller
+
+The sampler's memory is small, and a player like the SM-87 on an FM-1 has less. Two helpers find what a sample can do
+without. Both look at the original as loaded, so a fade out or a resampling already made doesn't change what they
+find. Their THRESHOLD is kept for the next sample.
+
+### FIND END
+
+**FIND END** finds where a one shot's sound has died away: the point after which nothing that plays comes up to
+**THRESHOLD**, in dB under the loudest of what plays. The waveform marks it (`UNDER -40DB`) and shades what would go,
+and the line under it says how much that is.
+
+![FIND END on a tom: under -40 dB for good from 0.51 s, two thirds of it can go](images/edit-find-end.png)
+
+**SET END** moves END there and gives the sample a 10 ms [fade out](#fade-out) if it has none, so it doesn't click
+where it now stops. Then [TRIM](#trim), or APPLY EDITS if it is resampled, lets go of the rest. A lower threshold
+keeps more of the tail.
+
+- Played backwards, the sample ends at START: FIND END moves START (**SET START**).
+- A looped sample plays on while the key is held, so there is no end to find.
+- A sample from the sampler gets END only: its fade out needs ALLOW EDITS.
+
+### FIND RATE
+
+**FIND RATE** looks at the frequencies of what plays: the highest one that comes up to **THRESHOLD**, in dB under the
+loudest frequency, and the lowest of the sampler's rates that holds it. A rate holds frequencies up to half of it, so
+content up to 6.4 kHz needs at least 12.8 kHz: the sampler's 13.2 kHz.
+
+![FIND RATE: content up to 6.4 kHz over -50 dB, so 13.2 kHz holds it](images/edit-find-rate.png)
+
+**SET RATE** sets [RESAMPLE](#resample) TO that rate, and the sample takes a third of the memory. It is never higher
+than the original's own rate when that is one of the sampler's. A sample from the sampler needs ALLOW EDITS first.
+
+The rate is a choice between memory and sound: the frequencies just under half the rate are dulled a little by the
+resampling, and the sampler names its rates by a bandwidth of about 0.4 of the rate (16 kHz at 39.6 kHz). For a
+little room, take the next rate up in RESAMPLE, or lower the threshold.
+
 ## Received samples
 
 A sample received from the sampler, or loaded from a disk image, is marked **FROM THE SAMPLER**. It is sent back
 exactly as it came, so its audio isn't edited: there are no attack, fade out, crossfade, resample or normalize
 settings for it.
-Its points, scan mode, direction and sound can still be changed, and TRIM cuts off what doesn't play.
+Its points, scan mode, direction and sound can still be changed, TRIM cuts off what doesn't play, and FIND END and
+FIND RATE show what it can do without.
 
 **ALLOW EDITS** lets its audio be edited like a loaded sample's. It is then sent and saved as edited, no longer as it
 came, and loses the FROM THE SAMPLER mark for good: receive it again to have the sampler's own. It asks first.
