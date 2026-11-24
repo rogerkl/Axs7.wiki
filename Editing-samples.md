@@ -47,6 +47,33 @@ start: the sample then plays from START to the loop end once, and loops back to 
 
 **PLAY** (hold it) plays the sample at its own pitch.
 
+## Finding a loop
+
+**FIND LOOP** looks inside the loop for a smaller one that is heard as little as possible:
+
+- **a smooth jump**: the sound around the loop end is like the sound around the loop start, so the jump back doesn't
+  click
+- **no step in level**: the level at the end of the loop is the level at its start, so it doesn't pump at every turn,
+  as a loop over a dying sound does. How the level moves within the loop (a tremolo, voices beating) is part of the
+  sound and is kept.
+- **as long as it can be**: a short loop repeats often and is heard. The longest the loop can be is 90% of the one
+  it looks in.
+
+Set SCAN to LOOP and the loop roughly around the part to loop, then press FIND LOOP. If you aren't satisfied, press it
+again: it looks inside the loop it found for a smaller one, and so on. **BACK** goes back to the loop before the last
+find, one find at a time.
+
+![FIND LOOP on a string pad: a 1.11 s loop inside the 1.6 s one, the jump -20 dB, no step in level](images/edit-find-loop.png)
+
+The line beside the buttons tells how the loop came out: its length, how much the jump differs from what it continues
+(`JUMP -20DB`: under about -30 dB it is smooth), and the step in level. A jump that isn't smooth is what
+[CROSSFADE](#crossfade) is for: a sustained sound like this pad, with voices beating, has no perfect place to jump,
+and a crossfade of some tens of ms smooths it.
+
+FIND LOOP is for a forward loop (an alternating loop has no jump). It looks at the sample as it plays, without the
+crossfade, which is made again for the new loop. The loop points can be set on a sample from the sampler too: its
+crossfade needs ALLOW EDITS.
+
 ## Fitting in the sampler
 
 The sampler holds at most **32752 samples** per slot: 0.83 s at its highest rate, 39.6 kHz, and twice as long at each
@@ -186,8 +213,8 @@ little room, take the next rate up in RESAMPLE, or lower the threshold.
 A sample received from the sampler, or loaded from a disk image, is marked **FROM THE SAMPLER**. It is sent back
 exactly as it came, so its audio isn't edited: there are no attack, fade out, crossfade, resample or normalize
 settings for it.
-Its points, scan mode, direction and sound can still be changed, TRIM cuts off what doesn't play, and FIND END and
-FIND RATE show what it can do without.
+Its points, scan mode, direction and sound can still be changed, FIND LOOP finds a loop in it, TRIM cuts off what
+doesn't play, and FIND END and FIND RATE show what it can do without.
 
 **ALLOW EDITS** lets its audio be edited like a loaded sample's. It is then sent and saved as edited, no longer as it
 came, and loses the FROM THE SAMPLER mark for good: receive it again to have the sampler's own. It asks first.

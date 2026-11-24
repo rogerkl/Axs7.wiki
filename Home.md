@@ -28,8 +28,8 @@ sampler too, as a sampler of its own, and to prepare samples and disk images for
   HxC floppy emulator uses them). S612 disks load too.
 - **Edit** samples without losing anything: START, END and loop points on a zoomable waveform, resampling to the
   sampler's rates, normalizing, 12 bit, a rendered attack and fade out, and a crossfade loop. All of these can be
-  undone, until you decide to write them into the sample. FIND END and FIND RATE find what a sample can do without,
-  to make it take less memory.
+  undone, until you decide to write them into the sample. FIND LOOP finds a loop that is heard as little as
+  possible, and FIND END and FIND RATE find what a sample can do without, to make it take less memory.
 - **Build programs** of keygroups (key ranges with root, transpose and fine tune), and play them from the on-screen
   keyboard, the computer keyboard or a MIDI keyboard.
 - **Shape the sound** as on the sampler: level, lowpass filter and release with velocity amounts, and an LFO for vibrato.
